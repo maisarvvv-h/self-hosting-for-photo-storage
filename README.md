@@ -100,7 +100,7 @@ Restic was selected over RAID 1 to provide encrypted backups, data deduplication
 
 ## Results
 
-### Runtipi — Application Management
+## Runtipi — Application Management
 
 <p align="left">
   <img src="screenshots/runtipi-dashboard.png" width="85%">
@@ -114,7 +114,7 @@ Runtipi serves as a centralised application management platform for deploying, c
 
 I selected Runtipi as an alternative to CasaOS after encountering installation compatibility issues with Linux Mint.
 
-### Tailscale — Secure Remote Access
+## Tailscale — Secure Remote Access
 
 <p align="left">
   <img src="screenshots/tailscale-dashboard.png" width="85%">
@@ -122,7 +122,8 @@ I selected Runtipi as an alternative to CasaOS after encountering installation c
 
 Individual family members were invited to join the private network using their own accounts. User approval requirements were enabled to ensure that new members must be authorised before joining the network.
 
-### Immich — Centralised Photo Management
+## Immich 
+### Centralised Photo Management
 
 <p align="left">
   <img src="screenshots/immich-laptop-view.png" height="300" alt="Immich Web Interface">
@@ -137,7 +138,7 @@ Immich serves as the primary photo and video management application, providing a
 
 Integration with Tailscale enables secure remote access, allowing users to browse and upload photos even when connected to a different network.
 
-### Immich — User and Storage Management
+### User and Storage Management
 
 <p align="left">
   <img src="screenshots/immich-admin-management.png" width="85%">
@@ -146,3 +147,15 @@ Integration with Tailscale enables secure remote access, allowing users to brows
 Individual user accounts were configured to allow family members to manage their own photo and video libraries independently.
 
 Through Immich's administration interface, storage quotas can be assigned to individual users, while administrators can monitor storage consumption and overall server usage. This helps manage the limited 1 TB primary storage effectively across multiple users.
+
+## Acknowledgements & References
+
+This project was inspired by the home server architecture and 
+implementation guide provided in the following repository:
+
+- [Original Home Server Guide](https://github.com/Adamya-Gupta/HomeServer-Guide)
+
+The original architecture was adapted to suit my existing hardware, 
+storage requirements and personal use case, with additional 
+implementations for automated backups, data protection and 
+scheduled system downtime.
