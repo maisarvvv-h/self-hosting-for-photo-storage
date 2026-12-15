@@ -16,7 +16,7 @@ My goal was to gain greater ownership and control over my personal data while de
 The project was developed using existing hardware, without purchasing additional equipment
 
 ## System Architecture
-image 
+![System Architecture](screenshots/system-architecture.png)
 The system uses Docker to deploy and manage containerised applications, Tailscale to enable secure remote access, and Restic to perform automated encrypted backups to a separate external hard drive.
 
 ## Technology Stack 
@@ -80,31 +80,27 @@ Record the backup results.
 ## Results 
 
 ### Runtipi - Application Management 
-# ![Runtipi - Application Management](screenshots/architecture.png)
-runtipi dashboards 
-* Figure 2: Runtipi Dashboard*
+![Runtipi dashboards](screenshots/runtipi-dashboard.png)
+![Runtipi applications](screenshots/runtipi-apps.png)
 
-# ![Runtipi - Application Management](screenshots/architecture.png)
-* Figure 3: Runtipi Apps*
 Runtipi serves as a centralised application management platform for deploying, configuring and managing Docker-based applications. It simplifies server administration through a web-based interface while providing visibility into system resource utilisation.
 I selected Runtipi as an alternative to CasaOS after encountering installation compatibility issues with Linux Mint.
 
 ### Tailscale - Secure Remote Access 
+![Tailscale admin dashboard](screenshots/tailscale-dashboard.png)
 
-*Figure 6: Tailscale administration dashboard displaying registered devices within the private network *
 Individual family members were invited to join the private network using their own accounts. User approval requirements were enabled to ensure that new members must be authorised before joining the network.
 
 ### Immich - Centralized Photo Management 
-## ![Runtipi - Application Management](screenshots/architecture.png)
-immich-laptop-ui
-immich-mobile-view 
+![Immich laptop view](screenshots/immich-laptop-view.png)
+![Immich mobile view](screenshots/immich-mobile-view.png)
 
 Immich serves as the primary photo and video management application, providing a self-hosted alternative to conventional cloud storage services. Photos and videos are stored locally on the home server while remaining accessible through both the web interface and mobile application.
 
 Integration with Tailscale enables secure remote access, allowing users to browse and upload photos even when connected to a different network.
+
 ### Immich - Administration Management 
-### immich-admin-management
-*Figure 5: Immich administration dashboard *
+![Immich administration dashboard](screenshots/immich-admin-management.png)
 
 Individual user accounts were configured to allow family members to manage their own photo and video libraries independently.
 
