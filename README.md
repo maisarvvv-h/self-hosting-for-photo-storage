@@ -102,11 +102,11 @@ Restic was selected over RAID 1 to provide encrypted backups, data deduplication
 
 ### Runtipi — Application Management
 
-<p align="center">
+<p align="left">
   <img src="screenshots/runtipi-dashboard.png" width="85%">
 </p>
 
-<p align="center">
+<p align="left">
   <img src="screenshots/runtipi-apps.png" width="85%">
 </p>
 
@@ -116,7 +116,7 @@ I selected Runtipi as an alternative to CasaOS after encountering installation c
 
 ### Tailscale — Secure Remote Access
 
-<p align="center">
+<p align="left">
   <img src="screenshots/tailscale-dashboard.png" width="85%">
 </p>
 
@@ -139,7 +139,7 @@ Integration with Tailscale enables secure remote access, allowing users to brows
 
 ### Immich — User and Storage Management
 
-<p align="center">
+<p align="left">
   <img src="screenshots/immich-admin-management.png" width="85%">
 </p>
 
