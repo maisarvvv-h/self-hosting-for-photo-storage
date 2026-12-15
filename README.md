@@ -93,7 +93,7 @@ Individual family members were invited to join the private network using their o
 
 ### Immich - Centralized Photo Management 
 ![Immich laptop view](screenshots/immich-laptop-view.png)
-![Immich mobile view](screenshots/immich-mobile-view.png)
+![Immich mobile view](screenshots/immich-mobile-view.jpeg)
 
 Immich serves as the primary photo and video management application, providing a self-hosted alternative to conventional cloud storage services. Photos and videos are stored locally on the home server while remaining accessible through both the web interface and mobile application.
 
