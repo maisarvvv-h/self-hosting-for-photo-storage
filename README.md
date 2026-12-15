@@ -23,7 +23,7 @@ The project was developed using existing hardware, without purchasing additional
 
 ## System Architecture
 
-<p align="center">
+<p align="left">
   <img src="screenshots/system-architecture.png" width="90%">
 </p>
 
@@ -124,9 +124,9 @@ Individual family members were invited to join the private network using their o
 
 ### Immich — Centralised Photo Management
 
-<p align="center">
-  <img src="screenshots/immich-laptop-view.png" width="70%" alt="Immich Web Interface">
-  <img src="screenshots/immich-mobile-view.jpeg" width="22%" alt="Immich Mobile Application">
+<p align="left">
+  <img src="screenshots/immich-laptop-view.png" height="300" alt="Immich Web Interface">
+  <img src="screenshots/immich-mobile-view.jpeg" height="300" alt="Immich Mobile Application">
 </p>
 
 <p align="center">
